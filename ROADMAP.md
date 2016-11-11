@@ -1,6 +1,3 @@
-# Roadmap
-***
-
 ## v0.12
 - KeyBinding API basis
 - Direct use of OSWindow-SDL2 binding (no more OSWindow abstractions)
