@@ -19,3 +19,6 @@
   - Import/export of SVG files
   - API to "visit" the scene graph ? 
 - Sparta Editor
+- Sub-windows management
+- API to propagate events from parent to children in the scene graph
+- 3D support (OpenGL / Matrix3D)
