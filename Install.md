@@ -1,14 +1,10 @@
 Use the following script to install stable Bloc in stable [Pharo](https://pharo.org/download):
 
 ```smalltalk
-[ Metacello new
+Metacello new
 	baseline: 'Bloc';
 	repository: 'github://pharo-graphics/Bloc:master/src';
-	onConflictUseIncoming;
-	ignoreImage;
-	load ]
-		on: MCMergeOrLoadWarning
-		do: [ :warning | warning load ]
+	load
 ```
 
 You can replace `master` by: 
