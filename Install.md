@@ -9,4 +9,10 @@ Metacello new
 
 You can replace `master` by: 
 * `dev` to work on the development branch
-* `v2.0.0-alpha` to load a released version
+* `v2.0.0` to load latest released version
+
+Add this project to your Baseline with:
+
+```Smalltalk
+spec baseline: 'Bloc' with: [ spec repository: 'github://pharo-graphics/Bloc:v2.0.0/src' ].
+```
